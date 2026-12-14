@@ -1,0 +1,5 @@
+.git
+.gitignore
+test
+*.log
+.DS_Store
