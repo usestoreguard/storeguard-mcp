@@ -27,7 +27,7 @@ Add to your `claude_desktop_config.json` or `.cursor/mcp.json`:
   "mcpServers": {
     "storeguard": {
       "command": "npx",
-      "args": ["-y", "github:USER520512/storeguard-mcp"]
+      "args": ["-y", "github:usestoreguard/storeguard-mcp"]
     }
   }
 }

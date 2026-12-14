@@ -29,7 +29,7 @@
   "homepage": "https://storeguard-audit.pages.dev",
   "repository": {
     "type": "git",
-    "url": "https://github.com/USER520512/storeguard-mcp.git"
+    "url": "https://github.com/usestoreguard/storeguard-mcp.git"
   },
   "license": "MIT"
 }
