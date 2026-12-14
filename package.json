@@ -1,0 +1,35 @@
+{
+  "name": "storeguard-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency MCP server to audit any public Shopify store for ChatGPT /api/mcp AI shopping readiness, Google Merchant Center (GMC) Misrepresentation risks, and installed theme/apps/script bloat.",
+  "type": "module",
+  "bin": {
+    "storeguard-mcp": "./bin/storeguard-mcp.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/storeguard-mcp.mjs",
+    "test": "node ./test/mcp.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "shopify",
+    "shopify-audit",
+    "ai-shopping",
+    "google-merchant-center",
+    "gmc",
+    "ecommerce",
+    "seo",
+    "claude-desktop",
+    "cursor"
+  ],
+  "homepage": "https://storeguard-audit.pages.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/USER520512/storeguard-mcp.git"
+  },
+  "license": "MIT"
+}
